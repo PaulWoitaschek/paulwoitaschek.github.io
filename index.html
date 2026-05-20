@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Paul Woitaschek</title>
+        <meta
+            name="description"
+            content="Paul Woitaschek — Director of Product Engineering at Yazio. Creator of Voice, an open-source Android audiobook player."
+        />
+        <link rel="icon" href="assets/voice.png" type="image/png" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main>
+            <header class="intro">
+                <img
+                    class="avatar"
+                    src="assets/profile.jpeg"
+                    alt=""
+                    width="128"
+                    height="128"
+                />
+                <h1>Paul Woitaschek</h1>
+            </header>
+
+            <section class="bio" aria-label="About">
+                <p class="lead">
+                    I'm Director of Product Engineering at
+                    <a href="https://www.yazio.com">Yazio</a>, leading the
+                    teams behind a health and nutrition product used by
+                    millions. My background is in Android, Kotlin
+                    Multiplatform, open source, and developer workflows.
+                </p>
+                <ul>
+                    <li>Leading product engineering teams at Yazio.</li>
+                    <li>
+                        <span data-android-years>12</span>+ years building
+                        Android apps.
+                    </li>
+                    <li>Early Kotlin Multiplatform adopter.</li>
+                    <li>
+                        Maintainer of Voice, an open-source audiobook
+                        player.
+                    </li>
+                    <li>
+                        Exploring practical AI workflows for software
+                        teams.
+                    </li>
+                </ul>
+            </section>
+
+            <section class="projects" aria-label="Projects">
+                <h2>Projects</h2>
+                <article class="project">
+                    <img
+                        class="project-icon"
+                        src="assets/voice.png"
+                        alt=""
+                        width="72"
+                        height="72"
+                    />
+                    <div class="project-body">
+                        <h3>Voice</h3>
+                        <p>Open-source audiobook player for Android.</p>
+                        <p class="project-links">
+                            <a href="https://github.com/PaulWoitaschek/Voice"
+                                >GitHub</a
+                            >
+                            <span aria-hidden="true">·</span>
+                            <a
+                                href="https://play.google.com/store/apps/details?id=de.ph1b.audiobook"
+                                >Play Store</a
+                            >
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <nav class="social" aria-label="Elsewhere">
+                <a href="https://github.com/PaulWoitaschek">GitHub</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.linkedin.com/in/paul-woitaschek-4a9952aa"
+                    >LinkedIn</a
+                >
+                <span aria-hidden="true">·</span>
+                <a href="https://medium.com/@woitaschek">Medium</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://twitter.com/paulwoitaschek">Twitter</a>
+                <span aria-hidden="true">·</span>
+                <a href="mailto:woitaschek@gmail.com">Email</a>
+            </nav>
+        </main>
+
+        <footer>
+            <a href="impressum.html">Impressum</a>
+        </footer>
+
+        <script>
+            (function () {
+                var ANDROID_START_YEAR = 2014;
+                var years = new Date().getFullYear() - ANDROID_START_YEAR;
+                document
+                    .querySelectorAll("[data-android-years]")
+                    .forEach(function (el) {
+                        el.textContent = years;
+                    });
+            })();
+        </script>
+    </body>
+</html>
